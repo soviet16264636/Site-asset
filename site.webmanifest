@@ -1,0 +1,16 @@
+{
+  "name": "Department of Spoiling Icon Test",
+  "short_name": "Icon Test",
+  "start_url": "./icon-test.html",
+  "display": "standalone",
+  "background_color": "#300817",
+  "theme_color": "#300817",
+  "icons": [
+    {
+      "src": "https://soviet16264636.github.io/Site-asset/IMG_5883.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
