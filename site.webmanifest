@@ -1,16 +1,16 @@
 {
-  "name": "Department of Spoiling Icon Test",
-  "short_name": "Icon Test",
-  "start_url": "./icon-test.html",
+  "id": "/Site-asset/",
+  "name": "The Department of Spoiling",
+  "short_name": "Spoiling",
+  "description": "The Department of Spoiling reward shop",
+  "start_url": "/Site-asset/",
+  "scope": "/Site-asset/",
   "display": "standalone",
-  "background_color": "#300817",
-  "theme_color": "#300817",
+  "orientation": "portrait",
+  "background_color": "#10090d",
+  "theme_color": "#10090d",
   "icons": [
     {
-      "src": "https://soviet16264636.github.io/Site-asset/IMG_5883.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
-}
+      "src": "IMG_5883.png",
+      "sizes": "192x192",
+      "type": "image
